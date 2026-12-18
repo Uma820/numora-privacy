@@ -6,11 +6,11 @@
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="Privacy Policy for Numora — Angel Numbers &amp; Personal Journal. Learn how Numora keeps your journal entries, reflections, and personal data strictly on your device.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://numora-privacy.vercel.app/">
+  <link rel="canonical" href="https://numorapersonalaurnal.netlify.app/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Numora — Privacy Policy">
   <meta property="og:description" content="Privacy Policy for Numora — Angel Numbers &amp; Personal Journal. Local-first personal journal with no accounts, no cloud collection, and no tracking.">
-  <meta property="og:url" content="https://numora-privacy.vercel.app/">
+  <meta property="og:url" content="https://numorapersonalaurnal.netlify.app/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233d2c5e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23f4ece0'%3EN%3C/text%3E%3C/svg%3E">
   <title>Numora — Privacy Policy</title>
   <style>
@@ -796,8 +796,8 @@
           <h2 id="heading-8">8. App Permissions &amp; Device Capabilities</h2>
           <p>Numora requests only minimal technical capabilities needed to run the app container and user-initiated file actions:</p>
           <ul>
-            <li><strong>Network access (<code>INTERNET</code>):</strong> Required by the Android WebView / Capacitor runtime environment and used in the web/PWA edition only to fetch static app-shell assets or cached typography if applicable. Your journal entries and personal notes are never sent over the network.</li>
-            <li><strong>Local file access &amp; sharing (<code>@capacitor/filesystem</code>, <code>@capacitor/share</code>):</strong> Used strictly when you explicitly tap Export, Import, or Share. Numora does not scan or read unrelated files on your device.</li>
+            <li><strong>Network access (<code>INTERNET</code>):</strong> Required by the Android WebView / Capacitor runtime environment (and in the web/PWA edition to load static app-shell assets or cached typography). Having this permission alone does not mean personal data is transmitted: your journal entries and personal notes stay on your device and are never automatically sent over the network.</li>
+            <li><strong>Local cache export &amp; Android sharing (<code>@capacitor/filesystem</code>, <code>@capacitor/share</code>):</strong> Used strictly for local cache/file export, snapshot import, and Android sharing when you explicitly tap Export, Import, or Share. Information is shared externally only to a destination you choose, and Numora does not scan or read unrelated files on your device.</li>
             <li><strong>Interface utilities (<code>@capacitor/app</code>, <code>@capacitor/keyboard</code>, <code>@capacitor/status-bar</code>, <code>@capacitor/splash-screen</code>):</strong> Used purely to handle keyboard resizing, status bar appearance, splash screen display, and app lifecycle behavior on Android.</li>
             <li><strong>Reminders without notification spam:</strong> Daily reflection reminders are shown solely as an in-app banner inside Numora; the App does not request system push notification permissions.</li>
           </ul>
@@ -815,7 +815,7 @@
             and Android OS) may independently collect standard installation, update, or OS-level diagnostic telemetry
             according to your Google account and Android device settings. In addition, if you use the browser/PWA
             edition of Numora on the web, your browser may load static fonts or app files cached for offline use.
-            Static hosting providers (such as Vercel for this privacy policy page) may log standard HTTP request
+            Static hosting providers (such as Netlify for this privacy policy page) may log standard HTTP request
             metadata (such as IP address and user agent) for security and reliability under their own privacy terms.
           </p>
         </section>
